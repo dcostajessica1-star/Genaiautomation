@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+requests
+python-dotenv
+pymupdf
+python-docx
+python-pptx
+qdrant-client
