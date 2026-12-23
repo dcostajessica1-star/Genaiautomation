@@ -1,7 +1,19 @@
+# Python
 venv/
+.venv/
 __pycache__/
+*.pyc
+
+# Environment variables
 .env
+
+# Uploaded documents and extracted files
 uploaded_documents/
 extracted_images/
 extracted_frames/
-*.pyc
+
+# IDE
+.vscode/
+
+# System
+.DS_Store
